@@ -54,6 +54,7 @@ Combination Sum II
 Permutations
 Subsets II
 Generate Parentheses
+Word Search
 Number of Islands
 Max Area of Island
 Clone Graph
@@ -64,25 +65,28 @@ Surrounded Regions
 Course Schedule
 Course Schedule II
 Graph Valid Tree
+Number of Connected Components in an Undirected Graph
 Network Delay Time
 Climbing Stairs
 Min Cost Climbing Stairs
 House Robber
 House Robber II
 Longest Palindromic Substring
-Partition Equal Subset Sum
 Palindromic Substrings
 Decode Ways
 Coin Change
 Maximum Product Subarray
 Word Break
 Longest Increasing Subsequence
+Partition Equal Subset Sum
 Unique Paths
+Longest Common Subsequence
 Maximum Subarray
 Jump Game
 Jump Game II
 Gas Station
 Hand of Straights
+Merge Triplets to Form Target
 Insert Interval
 Merge Intervals
 Meeting Rooms
