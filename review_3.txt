@@ -8,6 +8,7 @@ Products of Array Except Self
 Valid Palindrome
 Two Integer Sum II
 3Sum
+Container With Most Water
 Best Time to Buy and Sell Stock
 Longest Substring Without Repeating Characters
 Longest Repeating Character Replacement
@@ -42,6 +43,7 @@ Binary Tree Right Side View
 Count Good Nodes in Binary Tree
 Valid Binary Search Tree
 Kth Smallest Integer in BST
+Construct Binary Tree from Preorder and Inorder Traversal
 Implement Trie (Prefix Tree)
 Kth Largest Element in a Stream
 Last Stone Weight
@@ -96,6 +98,7 @@ Spiral Matrix
 Set Matrix Zeroes
 Non-Cyclical Number
 Plus One
+Pow(x, n)
 Single Number
 Number of 1 Bits
 Counting Bits
