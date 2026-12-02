@@ -57,6 +57,7 @@ Permutations
 Subsets II
 Generate Parentheses
 Word Search
+Palindrome Partitioning
 Number of Islands
 Max Area of Island
 Clone Graph
@@ -68,6 +69,7 @@ Course Schedule
 Course Schedule II
 Graph Valid Tree
 Number of Connected Components in an Undirected Graph
+Redundant Connection
 Network Delay Time
 Climbing Stairs
 Min Cost Climbing Stairs
@@ -83,6 +85,7 @@ Longest Increasing Subsequence
 Partition Equal Subset Sum
 Unique Paths
 Longest Common Subsequence
+Best Time to Buy and Sell Stock with Cooldown
 Maximum Subarray
 Jump Game
 Jump Game II
@@ -99,6 +102,7 @@ Set Matrix Zeroes
 Non-Cyclical Number
 Plus One
 Pow(x, n)
+Multiply Strings
 Single Number
 Number of 1 Bits
 Counting Bits
