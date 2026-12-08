@@ -5,6 +5,7 @@ Group Anagrams
 Top K Frequent Elements
 Encode and Decode Strings
 Products of Array Except Self
+Valid Sudoku
 Valid Palindrome
 Two Integer Sum II
 3Sum
@@ -22,6 +23,7 @@ Search a 2D Matrix
 Koko Eating Bananas
 Find Minimum in Rotated Sorted Array
 Search in Rotated Sorted Array
+Time Based Key-Value Store
 Reverse Linked List
 Merge Two Sorted Linked Lists
 Linked List Cycle Detection
@@ -96,6 +98,7 @@ Jump Game II
 Gas Station
 Hand of Straights
 Merge Triplets to Form Target
+Partition Labels
 Insert Interval
 Merge Intervals
 Meeting Rooms
