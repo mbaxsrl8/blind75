@@ -47,6 +47,7 @@ Valid Binary Search Tree
 Kth Smallest Integer in BST
 Construct Binary Tree from Preorder and Inorder Traversal
 Implement Trie (Prefix Tree)
+Design Add and Search Word Data Structure
 Kth Largest Element in a Stream
 Last Stone Weight
 K Closest Points to Origin
