@@ -53,6 +53,7 @@ Last Stone Weight
 K Closest Points to Origin
 Kth Largest Element in an Array
 Task Scheduler
+Design Twitter
 Subsets
 Combination Sum
 Combination Sum II
@@ -61,6 +62,7 @@ Subsets II
 Generate Parentheses
 Word Search
 Palindrome Partitioning
+Letter Combinations of a Phone Number
 Number of Islands
 Max Area of Island
 Clone Graph
