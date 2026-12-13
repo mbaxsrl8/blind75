@@ -6,6 +6,7 @@ Top K Frequent Elements
 Encode and Decode Strings
 Products of Array Except Self
 Valid Sudoku
+Longest Consecutive Sequence
 Valid Palindrome
 Two Integer Sum II
 3Sum
@@ -120,3 +121,4 @@ Number of 1 Bits
 Counting Bits
 Reverse Bits
 Missing Number
+Sum of Two Integers
