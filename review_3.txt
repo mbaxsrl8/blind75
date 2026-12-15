@@ -11,10 +11,12 @@ Valid Palindrome
 Two Integer Sum II
 3Sum
 Container With Most Water
+Trapping Rain Water
 Best Time to Buy and Sell Stock
 Longest Substring Without Repeating Characters
 Longest Repeating Character Replacement
 Permutation in String
+Minimum Window Substring
 Valid Parentheses
 Min Stack
 Evaluate Reverse Polish Notation
