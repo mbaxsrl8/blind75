@@ -21,6 +21,7 @@ Valid Parentheses
 Min Stack
 Evaluate Reverse Polish Notation
 Daily Temperatures
+Car Fleet
 Binary Search
 Search a 2D Matrix
 Koko Eating Bananas
@@ -36,6 +37,7 @@ Copy Linked List with Random Pointer
 Add Two Numbers
 Find the Duplicate Number
 LRU Cache
+Merge K Sorted Linked Lists
 Invert Binary Tree
 Maximum Depth of Binary Tree
 Diameter of Binary Tree
